@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>C + GitHub Beginner Guide</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, #2563eb, #1e40af);
+      padding: 30px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+
+    header p {
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: #020617;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    }
+
+    h2 {
+      color: #60a5fa;
+      margin-top: 0;
+    }
+
+    pre {
+      background: #020617;
+      padding: 15px;
+      border-radius: 8px;
+      overflow-x: auto;
+      border: 1px solid #1e293b;
+      color: #a5f3fc;
+    }
+
+    code {
+      color: #a5f3fc;
+    }
+
+    .tip {
+      background: #0c4a6e;
+      padding: 12px;
+      border-left: 5px solid #38bdf8;
+      border-radius: 6px;
+      margin-top: 10px;
+      color: #e0f2fe;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>C + GitHub Beginner Guide</h1>
+  <p>From Zero to Organized Repo (Step-by-Step)</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>🧠 What is a Branch?</h2>
+    <p>
+      Think of a branch like a <strong>photocopy</strong> of your project.  
+      You can practice on it without damaging the main version.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>🧰 What You Need</h2>
+    <ul>
+      <li>VS Code</li>
+      <li>Git installed</li>
+      <li>GitHub account</li>
+      <li>A folder with C code</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>📁 Step 1: Create Project Folder</h2>
+    <p>Create a folder named <code>C-Roadmap</code></p>
+
+    <pre>
+hello.c
+    </pre>
+
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    printf("My first C program\n");
+    return 0;
+}
+    </pre>
+  </div>
+
+  <div class="card">
+    <h2>🔁 Step 2: Turn Folder into Git Project</h2>
+    <pre>git init</pre>
+  </div>
+
+  <div class="card">
+    <h2>🌐 Step 3: Create GitHub Repository</h2>
+    <p>
+      Go to github.com → New Repository  
+      <br>Name: <code>C-Roadmap</code>  
+      <br>Make it <strong>Public</strong>
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>🔗 Step 4: Connect to GitHub</h2>
+    <pre>git remote add origin YOUR_REPO_LINK</pre>
+  </div>
+
+  <div class="card">
+    <h2>🚀 Step 5: Upload First Code</h2>
+    <pre>
+git add .
+git commit -m "my first C code"
+git push -u origin main
+    </pre>
+  </div>
+
+  <div class="card">
+    <h2>🌱 Step 6: Create First Branch</h2>
+    <pre>git checkout -b basics</pre>
+  </div>
+
+  <div class="card">
+    <h2>📂 Step 7: Add Basic Files</h2>
+
+    <pre>
+1-Basics/input.c
+    </pre>
+
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int age;
+    printf("Enter your age: ");
+    scanf("%d", &age);
+    printf("You are %d years old\n", age);
+    return 0;
+}
+    </pre>
+  </div>
+
+  <div class="card">
+    <h2>📤 Step 8: Push Branch</h2>
+    <pre>
+git add .
+git commit -m "added basic input program"
+git push -u origin basics
+    </pre>
+  </div>
+
+  <div class="card">
+    <h2>🔄 Step 9: Merge to Main</h2>
+    <pre>
+git checkout main
+git merge basics
+git push
+    </pre>
+  </div>
+
+  <div class="card">
+    <h2>📁 Final Folder Structure</h2>
+    <pre>
+C-Roadmap
+├── hello.c
+├── 1-Basics
+├── 2-Loops
+├── 3-Functions
+├── 4-Arrays
+├── 5-Pointers
+    </pre>
+  </div>
+
+  <div class="card">
+    <h2>🎯 Daily Rule</h2>
+    <p>Write small code → Commit → Push</p>
+
+    <div class="tip">
+      Consistency beats talent.  
+      One small commit daily = Big growth.
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  Built for beginners who want real proof, not just certificates.
+</footer>
+
+</body>
+</html>
